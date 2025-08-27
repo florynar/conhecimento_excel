@@ -1,0 +1,103 @@
+{
+  "funcoes_excel": [
+    {
+      "nome": "SOMA",
+      "categoria": "Matemática e Trigonométrica",
+      "descricao": "Soma todos os números em um intervalo de células.",
+      "sintaxe": "=SOMA(número1, [número2], ...)",
+      "argumentos": [
+        {
+          "nome": "número1",
+          "tipo": "obrigatório",
+          "descricao": "O primeiro item que você deseja somar. Pode ser um número, uma referência de célula ou um intervalo."
+        },
+        {
+          "nome": "número2",
+          "tipo": "opcional",
+          "descricao": "Itens adicionais que você deseja somar."
+        }
+      ],
+      "exemplo": "=SOMA(A1:A10)",
+      "casos_de_uso": [
+        "Calcular o total de vendas mensais.",
+        "Somar o custo de todos os itens em um carrinho de compras."
+      ]
+    },
+    {
+      "nome": "PROCV",
+      "categoria": "Pesquisa e Referência",
+      "descricao": "Procura um valor na primeira coluna de uma tabela e retorna um valor na mesma linha de uma coluna especificada.",
+      "sintaxe": "=PROCV(valor_procurado, matriz_tabela, núm_índice_col, [procurar_intervalo])",
+      "argumentos": [
+        {
+          "nome": "valor_procurado",
+          "tipo": "obrigatório",
+          "descricao": "O valor que você quer encontrar na primeira coluna da tabela."
+        },
+        {
+          "nome": "matriz_tabela",
+          "tipo": "obrigatório",
+          "descricao": "O intervalo de células que contém os dados."
+        },
+        {
+          "nome": "núm_índice_col",
+          "tipo": "obrigatório",
+          "descricao": "O número da coluna no intervalo de tabela que contém o valor a ser retornado."
+        },
+        {
+          "nome": "procurar_intervalo",
+          "tipo": "opcional",
+          "descricao": "VERDADEIRO para uma correspondência aproximada, ou FALSO para uma correspondência exata. FALSO é o mais comum."
+        }
+      ],
+      "exemplo": "=PROCV(\"João\", A2:C10, 3, FALSO)",
+      "casos_de_uso": [
+        "Encontrar o preço de um produto a partir de seu código.",
+        "Obter o endereço de um cliente com base em seu nome."
+      ]
+    },
+    {
+      "nome": "XLOOKUP",
+      "categoria": "Pesquisa e Referência",
+      "descricao": "Procura um item em um intervalo ou matriz e retorna o item correspondente do segundo intervalo ou matriz.",
+      "sintaxe": "=XLOOKUP(valor_procurado, matriz_pesquisa, matriz_retorno, [se_nao_encontrado], [modo_correspondencia], [modo_pesquisa])",
+      "argumentos": [
+        {
+          "nome": "valor_procurado",
+          "tipo": "obrigatório",
+          "descricao": "O valor que você quer encontrar."
+        },
+        {
+          "nome": "matriz_pesquisa",
+          "tipo": "obrigatório",
+          "descricao": "O intervalo ou matriz a ser pesquisada."
+        },
+        {
+          "nome": "matriz_retorno",
+          "tipo": "obrigatório",
+          "descricao": "O intervalo ou matriz a ser retornado."
+        },
+        {
+          "nome": "se_nao_encontrado",
+          "tipo": "opcional",
+          "descricao": "O texto que você quer retornar se nenhuma correspondência for encontrada."
+        },
+        {
+          "nome": "modo_correspondencia",
+          "tipo": "opcional",
+          "descricao": "Define o tipo de correspondência (exata, próxima menor, próxima maior)."
+        },
+        {
+          "nome": "modo_pesquisa",
+          "tipo": "opcional",
+          "descricao": "Define a ordem de pesquisa (primeiro para o último, último para o primeiro)."
+        }
+      ],
+      "exemplo": "=XLOOKUP(\"Código-A\", B2:B10, C2:C10)",
+      "casos_de_uso": [
+        "Substituir o PROCV para uma pesquisa mais flexível e poderosa.",
+        "Buscar um valor em qualquer coluna e retornar um valor de qualquer outra coluna, independentemente da sua posição."
+      ]
+    }
+  ]
+}
